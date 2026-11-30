@@ -137,7 +137,7 @@ Known Limitations and Future Improvements
 The search bar and the category icons are visual only and are not connected to any filtering yet.
 Planned: working search and category filters, pagination, a wishlist, user profile pages and automated tests.
 Author
-Sachin Kumar
+saurav mandal 
 
 B.Tech Computer Science and Engineering student, interested in full-stack web development.
 
