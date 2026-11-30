@@ -141,6 +141,6 @@ Sachin Kumar
 
 B.Tech Computer Science and Engineering student, interested in full-stack web development.
 
-GitHub: nullSachin
+GitHub: saurav204
 
 Built as a learning project to practise full-stack development with Node.js, Express and MongoDB.
